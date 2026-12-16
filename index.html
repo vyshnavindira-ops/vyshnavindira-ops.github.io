@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vyshnav P P | Cybersecurity, Networking &amp; Flutter Developer</title>
+<meta name="description" content="Portfolio of Vyshnav P P: CompTIA Security+ and OCSP certified, BCA graduate with experience in cybersecurity, networking and Flutter app development.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#050505; --coal:#101010; --panel:#171515; --line:#2b2323;
+  --blood:#8c1b1b; --red:#b3262b; --ember:#d9363e;
+  --text:#e9e4e2; --muted:#a39a98;
+  --display:'Oswald','Arial Narrow',Impact,sans-serif;
+  --body:'Source Sans 3',system-ui,Segoe UI,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--black);color:var(--text);font-family:var(--body);font-size:1.05rem;line-height:1.65}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ember);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:rgba(5,5,5,.92);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+nav strong{font-family:var(--display);letter-spacing:.06em;font-size:1.1rem}
+nav ul{display:flex;gap:22px;list-style:none;overflow-x:auto}
+nav a{text-decoration:none;color:var(--muted);font-size:.95rem;white-space:nowrap}
+nav a:hover{color:var(--ember)}
+
+/* hero */
+.hero{padding:96px 0 80px;border-bottom:1px solid var(--line);background:
+  linear-gradient(90deg,var(--blood) 0 6px,transparent 6px),
+  radial-gradient(ellipse at 85% 0%,rgba(140,27,27,.28),transparent 60%),var(--black)}
+.hero .wrap{padding-left:40px}
+.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(3.2rem,11vw,7.5rem);line-height:.95;letter-spacing:.01em;text-transform:uppercase}
+.hero h1 span{display:block;color:var(--red)}
+.roles{margin-top:26px;color:var(--muted);font-size:1.1rem;max-width:60ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-block;padding:12px 24px;border:1px solid var(--red);text-decoration:none;font-weight:600;transition:background .2s,color .2s}
+.btn.solid{background:var(--red);color:#fff}
+.btn:hover{background:var(--ember);border-color:var(--ember);color:#fff}
+
+/* sections */
+section{padding:84px 0;border-bottom:1px solid var(--line)}
+section:nth-of-type(even){background:var(--coal)}
+h2{font-family:var(--display);font-weight:700;font-size:2.4rem;text-transform:uppercase;letter-spacing:.03em;margin-bottom:34px;padding-left:16px;border-left:5px solid var(--red)}
+h3{font-family:var(--display);font-weight:500;font-size:1.4rem;letter-spacing:.02em}
+.lead{max-width:70ch;font-size:1.15rem}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:34px}
+.fact{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--blood);padding:18px}
+.fact b{display:block;font-family:var(--display);font-weight:500;font-size:1.15rem}
+.fact span{color:var(--muted);font-size:.95rem}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.skill{background:var(--panel);border:1px solid var(--line);padding:24px}
+.skill h3{margin-bottom:14px;color:var(--ember)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+.tags li{border:1px solid var(--blood);background:#1c1111;padding:3px 12px;font-size:.92rem}
+
+/* projects */
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(440px,1fr));gap:22px}
+.card{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--red);padding:26px}
+.card .stack{color:var(--ember);font-size:.95rem;margin:4px 0 14px}
+.card .status{display:inline-block;margin-bottom:14px;padding:2px 10px;border:1px solid var(--blood);color:var(--muted);font-size:.85rem}
+ul.pts{padding-left:20px}
+ul.pts li{margin-bottom:9px;color:#d6cfcd}
+ul.pts li::marker{color:var(--red)}
+
+/* experience / edu */
+.entry{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--red);padding:26px;margin-bottom:20px}
+.entry .meta{color:var(--muted);margin:4px 0 14px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+
+/* contact */
+.contact a.row{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:1.15rem}
+.contact a.row:hover{color:var(--ember)}
+.contact a.row span{color:var(--muted)}
+footer{padding:30px 0;color:var(--muted);text-align:center;font-size:.9rem}
+
+@media(max-width:560px){
+  .projects{grid-template-columns:1fr}
+  .hero .wrap{padding-left:28px}
+  nav strong{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <strong>VYSHNAV P P</strong>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Vyshnav <span>P P</span></h1>
+    <p class="roles">Information Technology, Cybersecurity, Networking and Software Development. CompTIA Security+ and OCSP certified, building Flutter apps and learning to break and defend systems.</p>
+    <div class="cta">
+      <a class="btn solid" href="#projects">View projects</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p class="lead">I'm a technology professional with a background in computer applications and practical exposure to cybersecurity, networking and software development. I hold CompTIA Security+ and OCSP certifications, and I have hands-on project experience designing and developing Flutter application interfaces, booking workflows and application features.</p>
+    <div class="facts">
+      <div class="fact"><b>CompTIA Security+</b><span>Certified</span></div>
+      <div class="fact"><b>OCSP</b><span>Offenso Certified Security Professional</span></div>
+      <div class="fact"><b>BCA, 2022 to 2025</b><span>Bengaluru North University</span></div>
+      <div class="fact"><b>Languages</b><span>Malayalam, English, Hindi</span></div>
+    </div>
+    <p class="lead" style="margin-top:30px">Recognised for academic performance; participated in technical workshops and seminars.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Technical skills</h2>
+    <div class="skills">
+      <div class="skill"><h3>Programming</h3>
+        <ul class="tags"><li>Python</li><li>Java</li><li>Dart</li><li>C</li></ul></div>
+      <div class="skill"><h3>Mobile development</h3>
+        <ul class="tags"><li>Flutter</li><li>Dart</li></ul></div>
+      <div class="skill"><h3>Cybersecurity tools</h3>
+        <ul class="tags"><li>Nmap</li><li>Burp Suite</li><li>Metasploit</li><li>Nessus</li><li>Gobuster</li><li>WPScan</li><li>John the Ripper</li><li>Frida</li><li>JADX</li></ul></div>
+      <div class="skill"><h3>Networking</h3>
+        <ul class="tags"><li>TCP/IP</li><li>DNS</li><li>DHCP</li><li>IP addressing</li><li>Subnetting</li><li>Routing and switching</li><li>Network security</li><li>FortiGate configuration</li></ul></div>
+      <div class="skill"><h3>Other</h3>
+        <ul class="tags"><li>Linux</li><li>Windows</li><li>Troubleshooting</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="projects">
+
+      <article class="card">
+        <h3>Aqua Service: Water Service Booking App</h3>
+        <p class="stack">Flutter | Firebase (integration in progress)</p>
+        <ul class="pts">
+          <li>Designed and developed a customer-facing booking flow for home and water-related services, including car wash, water-tank cleaning, pressure washing, interlock cleaning, and house/roof cleaning.</li>
+          <li>Built the home interface with service cards and search, service-detail views, estimated pricing, date/time selection, address entry, and optional booking notes.</li>
+          <li>Implemented a booking confirmation flow and app navigation across Home, Bookings, and Profile sections; created an in-app booking-history interface.</li>
+          <li>Configured the Firebase project and Firestore-related dependencies for persistent booking storage; end-to-end Firebase integration and production booking management remain in progress.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>ThenguMate: Coconut &amp; Areca-Nut Climbing Booking App</h3>
+        <p class="stack">Flutter | Android</p>
+        <ul class="pts">
+          <li>Designed a Kerala-focused booking application for customers to request coconut-tree and areca-nut climbing services, with a simple green-themed interface and Malayalam/English direction.</li>
+          <li>Built the initial app flow with splash, phone-number entry and OTP-format validation screens, followed by a home screen with service selection and a quantity control for the number of trees.</li>
+          <li>Developed the booking form to capture the selected service, tree count, job location/address, preferred date and time, and optional instructions; included basic input validation and date selection.</li>
+          <li>Added the Home, Recent and Profile navigation structure. Phone OTP authentication, database-backed booking submission, booking-history persistence and worker notifications are planned backend features, not yet completed.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Medicine Selling Application</h3>
+        <p class="stack">Flutter</p>
+        <ul class="pts">
+          <li>Developed Flutter UI components for a medicine-selling application, focusing on the customer-facing interface and screen structure.</li>
+          <li>Worked on application navigation and profile-related screens, including a visually structured profile layout inspired by modern media-app profile interfaces.</li>
+          <li>Focused on reusable interface elements, screen layout and user navigation. This project covers UI development rather than a completed payment, inventory or backend system.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Vehicle Info Notifier</h3>
+        <p class="stack">Flutter | Android</p>
+        <span class="status">In development</span>
+        <ul class="pts">
+          <li>Planned an Android application for businesses managing vehicle fleets, with the initial use case covering a fleet of more than 30 vehicles.</li>
+          <li>Defined vehicle-document tracking requirements for insurance, Pollution Under Control (PUC), permit and road-tax renewal dates, along with additional vehicle maintenance/inspection date tracking.</li>
+          <li>Defined reminder notifications for upcoming and overdue renewal dates, with support for multiple users and a centralized view of vehicle records.</li>
+          <li>Currently in the architecture and implementation-planning stage; the feature scope is defined, but completed reminder delivery and production data storage are not yet built.</li>
+        </ul>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Professional experience</h2>
+    <article class="entry">
+      <h3>Cybersecurity Intern</h3>
+      <p class="meta">Atmic Systemics, through Koshys Institute of Management Studies | 2023</p>
+      <ul class="pts">
+        <li>Conducted vulnerability scans and analysed results to identify potential security risks.</li>
+        <li>Supported simulated incident-response exercises and learned secure system and network practices.</li>
+        <li>Documented cybersecurity awareness activities and recommended basic risk-mitigation measures.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Certifications &amp; education</h2>
+    <div class="two">
+      <article class="entry">
+        <h3>Certifications</h3>
+        <ul class="pts" style="margin-top:12px">
+          <li>CompTIA Security+</li>
+          <li>Offenso Certified Security Professional (OCSP), Offenso Hackers Academy</li>
+        </ul>
+      </article>
+      <article class="entry">
+        <h3>Education</h3>
+        <p class="meta">2022 to 2025</p>
+        <p>Bachelor of Computer Applications (BCA)<br>Bengaluru North University, Koshys Institute of Management Studies</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <a class="row" href="mailto:vyshnavindira@gmail.com">Email <span>vyshnavindira@gmail.com</span></a>
+    <a class="row" href="tel:+918590169089">Phone <span>+91 8590169089</span></a>
+    <a class="row" href="https://linkedin.com/in/vyshnav-pp-938a102a5" target="_blank" rel="noopener">LinkedIn <span>linkedin.com/in/vyshnav-pp-938a102a5</span></a>
+    <a class="row" href="#about" style="border:0">Location <span>India</span></a>
+  </div>
+</section>
+
+<footer>&copy; 2026 Vyshnav P P</footer>
+</body>
+</html>
