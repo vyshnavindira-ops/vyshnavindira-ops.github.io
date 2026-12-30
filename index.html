@@ -3,251 +3,266 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vyshnav P P | Cybersecurity, Networking &amp; Flutter Developer</title>
+<title>Vyshnav P P | Cybersecurity, Networking & Flutter Developer</title>
 <meta name="description" content="Portfolio of Vyshnav P P: CompTIA Security+ and OCSP certified, BCA graduate with experience in cybersecurity, networking and Flutter app development.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --black:#050505; --coal:#101010; --panel:#171515; --line:#2b2323;
-  --blood:#8c1b1b; --red:#b3262b; --ember:#d9363e;
-  --text:#e9e4e2; --muted:#a39a98;
-  --display:'Oswald','Arial Narrow',Impact,sans-serif;
-  --body:'Source Sans 3',system-ui,Segoe UI,Arial,sans-serif;
-}
+:root{--bg:#070405;--red:#ff1f3d;--deep:#7a0a18;--glass:rgba(255,255,255,.04);--line:rgba(255,64,85,.28);--txt:#f3eaea;--mut:#a99a9c}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{background:var(--black);color:var(--text);font-family:var(--body);font-size:1.05rem;line-height:1.65}
-a{color:inherit}
-:focus-visible{outline:2px solid var(--ember);outline-offset:3px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-
+html{scroll-behavior:smooth}
+body{background:radial-gradient(1200px 700px at 80% -10%,#2a060d 0%,transparent 60%),radial-gradient(900px 600px at -10% 60%,#1e050a 0%,transparent 60%),var(--bg);color:var(--txt);font:400 16px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.h{font-family:Anton,Impact,sans-serif;text-transform:uppercase;line-height:.95;letter-spacing:.01em}
+.red{color:var(--red)}
 /* nav */
-nav{position:sticky;top:0;z-index:10;background:rgba(5,5,5,.92);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
-nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
-nav strong{font-family:var(--display);letter-spacing:.06em;font-size:1.1rem}
-nav ul{display:flex;gap:22px;list-style:none;overflow-x:auto}
-nav a{text-decoration:none;color:var(--muted);font-size:.95rem;white-space:nowrap}
-nav a:hover{color:var(--ember)}
-
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;display:flex;gap:4px;padding:6px;border:1px solid var(--line);border-radius:99px;background:rgba(15,6,8,.7);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);max-width:94vw;overflow-x:auto;scrollbar-width:none}
+nav a{padding:7px 14px;border-radius:99px;font-size:13px;color:var(--mut);white-space:nowrap;transition:.25s}
+nav a:hover,nav a.on{background:var(--red);color:#fff}
 /* hero */
-.hero{padding:96px 0 80px;border-bottom:1px solid var(--line);background:
-  linear-gradient(90deg,var(--blood) 0 6px,transparent 6px),
-  radial-gradient(ellipse at 85% 0%,rgba(140,27,27,.28),transparent 60%),var(--black)}
-.hero .wrap{padding-left:40px}
-.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(3.2rem,11vw,7.5rem);line-height:.95;letter-spacing:.01em;text-transform:uppercase}
-.hero h1 span{display:block;color:var(--red)}
-.roles{margin-top:26px;color:var(--muted);font-size:1.1rem;max-width:60ch}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-.btn{display:inline-block;padding:12px 24px;border:1px solid var(--red);text-decoration:none;font-weight:600;transition:background .2s,color .2s}
-.btn.solid{background:var(--red);color:#fff}
-.btn:hover{background:var(--ember);border-color:var(--ember);color:#fff}
-
-/* sections */
-section{padding:84px 0;border-bottom:1px solid var(--line)}
-section:nth-of-type(even){background:var(--coal)}
-h2{font-family:var(--display);font-weight:700;font-size:2.4rem;text-transform:uppercase;letter-spacing:.03em;margin-bottom:34px;padding-left:16px;border-left:5px solid var(--red)}
-h3{font-family:var(--display);font-weight:500;font-size:1.4rem;letter-spacing:.02em}
-.lead{max-width:70ch;font-size:1.15rem}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:34px}
-.fact{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--blood);padding:18px}
-.fact b{display:block;font-family:var(--display);font-weight:500;font-size:1.15rem}
-.fact span{color:var(--muted);font-size:.95rem}
-
-/* skills */
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
-.skill{background:var(--panel);border:1px solid var(--line);padding:24px}
-.skill h3{margin-bottom:14px;color:var(--ember)}
-.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
-.tags li{border:1px solid var(--blood);background:#1c1111;padding:3px 12px;font-size:.92rem}
-
-/* projects */
-.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(440px,1fr));gap:22px}
-.card{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--red);padding:26px}
-.card .stack{color:var(--ember);font-size:.95rem;margin:4px 0 14px}
-.card .status{display:inline-block;margin-bottom:14px;padding:2px 10px;border:1px solid var(--blood);color:var(--muted);font-size:.85rem}
-ul.pts{padding-left:20px}
-ul.pts li{margin-bottom:9px;color:#d6cfcd}
-ul.pts li::marker{color:var(--red)}
-
-/* experience / edu */
-.entry{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--red);padding:26px;margin-bottom:20px}
-.entry .meta{color:var(--muted);margin:4px 0 14px}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
-
-/* contact */
-.contact a.row{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:1.15rem}
-.contact a.row:hover{color:var(--ember)}
-.contact a.row span{color:var(--muted)}
-footer{padding:30px 0;color:var(--muted);text-align:center;font-size:.9rem}
-
-@media(max-width:560px){
-  .projects{grid-template-columns:1fr}
-  .hero .wrap{padding-left:28px}
-  nav strong{display:none}
+.hero{position:relative;min-height:100svh;overflow:hidden;display:flex;align-items:flex-end}
+.big{position:absolute;left:50%;top:13%;transform:translateX(-50%);font-size:clamp(84px,24vw,360px);background:linear-gradient(180deg,#ff2a44 10%,var(--deep) 90%);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap;animation:rise 1.2s cubic-bezier(.2,.8,.2,1) both}
+.me{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:84%;aspect-ratio:900/1400;isolation:isolate;-webkit-mask-image:radial-gradient(ellipse 58% 60% at 50% 40%,#000 52%,transparent 100%);mask-image:radial-gradient(ellipse 58% 60% at 50% 40%,#000 52%,transparent 100%);animation:rise 1.4s .2s cubic-bezier(.2,.8,.2,1) both}
+.me img{width:100%;height:100%;object-fit:cover;filter:grayscale(.65) contrast(1.15) brightness(.92)}
+.me::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,#ff1f3d,#3a040b);mix-blend-mode:color;opacity:.55}
+.intro{position:relative;z-index:3;padding:0 6vw 7vh;max-width:560px}
+.script{font:600 clamp(28px,4vw,44px) Caveat,cursive;color:#fff}
+.intro h1{font-size:clamp(44px,7vw,92px);margin:2px 0 14px}
+.intro p{color:var(--mut);max-width:44ch;font-size:15px}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.btn{padding:12px 22px;border-radius:99px;font-weight:600;font-size:14px;border:1px solid var(--line);background:var(--glass);backdrop-filter:blur(10px);transition:.25s}
+.btn.pri{background:var(--red);border-color:var(--red);color:#fff;box-shadow:0 0 30px rgba(255,31,61,.45)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(255,31,61,.35)}
+.badges{position:absolute;z-index:3;right:5vw;bottom:7vh;display:flex;flex-direction:column;gap:10px;text-align:right}
+.badges span{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.badges b{display:block;color:#fff;font:400 26px Anton,sans-serif;letter-spacing:.02em}
+@media(max-width:760px){
+ .hero{align-items:flex-end}
+ .me{height:62%}
+ .big{top:11%}
+ .intro{padding:0 22px 6vh;max-width:none;background:linear-gradient(0deg,#070405 35%,transparent)}
+ .badges{display:none}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@keyframes rise{from{opacity:0;transform:translateX(-50%) translateY(50px)}to{opacity:1;transform:translateX(-50%)}}
+/* sections */
+section{padding:110px 6vw 40px;max-width:1240px;margin:0 auto}
+.t{font-size:clamp(48px,11vw,150px);margin-bottom:34px}
+.t span{-webkit-text-stroke:1.5px var(--red);color:transparent}
+.glass{background:var(--glass);border:1px solid var(--line);border-radius:22px;padding:26px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:.35s}
+.glass:hover{border-color:var(--red);box-shadow:0 0 40px rgba(255,31,61,.18);transform:translateY(-4px)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.about{display:grid;gap:18px;grid-template-columns:1.4fr 1fr}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
+.facts{display:grid;gap:12px}
+.facts div b{display:block;color:var(--red);font:400 22px Anton,sans-serif;letter-spacing:.03em;text-transform:uppercase}
+.facts div span{color:var(--mut);font-size:14px}
+h3{font:400 24px Anton,sans-serif;text-transform:uppercase;letter-spacing:.02em;margin-bottom:6px}
+.tag{display:inline-block;font-size:12px;padding:3px 11px;border-radius:99px;border:1px solid var(--line);color:var(--mut);margin:0 6px 8px 0}
+.tag.live{color:#ffb3bd;border-color:var(--red)}
+.card ul{list-style:none;margin-top:10px}
+.card li{position:relative;padding-left:18px;margin:8px 0;color:#d6c9cb;font-size:14.5px}
+.card li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;border-radius:50%;background:var(--red);box-shadow:0 0 10px var(--red)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips i{font-style:normal;font-size:13px;padding:6px 13px;border-radius:99px;background:rgba(255,31,61,.1);border:1px solid var(--line)}
+/* ticker */
+.tick{overflow:hidden;border-block:1px solid var(--line);margin:50px 0 0;padding:16px 0;background:rgba(255,31,61,.05)}
+.tick div{display:flex;gap:46px;width:max-content;animation:slide 28s linear infinite;font:400 34px Anton,sans-serif;text-transform:uppercase;color:transparent;-webkit-text-stroke:1px #c9a4a9}
+.tick div b{font-weight:400;color:var(--red);-webkit-text-stroke:0}
+@keyframes slide{to{transform:translateX(-50%)}}
+/* journey */
+.jr{overflow-x:auto;padding-bottom:8px}
+.jr svg{min-width:680px;width:100%;height:auto;display:block}
+.jr text{fill:#d9cbcd;font:500 13px Inter,sans-serif}
+.jr .y{fill:#fff;font:400 20px Anton,sans-serif}
+.line{stroke-dasharray:1400;stroke-dashoffset:1400;transition:stroke-dashoffset 2.4s ease}
+.in .line{stroke-dashoffset:0}
+/* contact */
+.cg{display:grid;gap:18px;grid-template-columns:1fr 1fr}
+@media(max-width:820px){.cg{grid-template-columns:1fr}}
+form{display:grid;gap:12px}
+input,textarea{width:100%;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:rgba(0,0,0,.35);color:#fff;font:inherit;outline:none}
+input:focus,textarea:focus{border-color:var(--red)}
+textarea{min-height:120px;resize:vertical}
+button.btn{cursor:pointer;font-family:inherit}
+.links a{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);transition:.25s}
+.links a:hover{color:var(--red);padding-left:8px}
+.links a span{color:var(--mut);font-size:14px}
+.sig{font-size:clamp(46px,13.5vw,190px);text-align:center;margin-top:80px;color:transparent;-webkit-text-stroke:1.5px var(--red);white-space:nowrap;opacity:.9}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:10px 0 40px}
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
 </style>
+<noscript><style>.rv{opacity:1;transform:none}.line{stroke-dashoffset:0}</style></noscript>
 </head>
 <body>
 
 <nav>
-  <div class="wrap">
-    <strong>VYSHNAV P P</strong>
-    <ul>
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
+  <a href="#top" class="on">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
 </nav>
 
-<header class="hero">
-  <div class="wrap">
-    <h1>Vyshnav <span>P P</span></h1>
-    <p class="roles">Information Technology, Cybersecurity, Networking and Software Development. CompTIA Security+ and OCSP certified, building Flutter apps and learning to break and defend systems.</p>
-    <div class="cta">
-      <a class="btn solid" href="#projects">View projects</a>
-      <a class="btn" href="#contact">Get in touch</a>
-      <a class="btn" href="Vyshnav_P_P_CV.pdf" download="Vyshnav_P_P_CV.pdf">Download CV</a>
+<header class="hero" id="top">
+  <div class="big h">Portfolio</div>
+  <div class="me"><img src="photo.jpg" alt="Vyshnav P P"></div>
+  <div class="intro">
+    <span class="script">Hello, I’m</span>
+    <h1 class="h">Vyshnav<br><span class="red">P P</span></h1>
+    <p>Cybersecurity, networking and Flutter developer. Building apps and learning to break and defend systems.</p>
+    <div class="btns">
+      <a class="btn pri" href="#projects">View projects</a>
+      <a class="btn" href="Vyshnav_P_P_CV.pdf">Download CV</a>
     </div>
+  </div>
+  <div class="badges">
+    <div><span>Certified</span><b>CompTIA Security+</b></div>
+    <div><span>Certified</span><b>OCSP</b></div>
+    <div><span>BCA</span><b>2022 – 2025</b></div>
   </div>
 </header>
 
 <section id="about">
-  <div class="wrap">
-    <h2>About</h2>
-    <p class="lead">I'm a technology professional with a background in computer applications and practical exposure to cybersecurity, networking and software development. I hold CompTIA Security+ and OCSP certifications, and I have hands-on project experience designing and developing Flutter application interfaces, booking workflows and application features.</p>
-    <div class="facts">
-      <div class="fact"><b>CompTIA Security+</b><span>Certified</span></div>
-      <div class="fact"><b>OCSP</b><span>Offenso Certified Security Professional</span></div>
-      <div class="fact"><b>BCA, 2022 to 2025</b><span>Bengaluru North University</span></div>
-      <div class="fact"><b>Languages</b><span>Malayalam, English, Hindi</span></div>
+  <h2 class="t h rv">About <span>me.</span></h2>
+  <div class="about">
+    <div class="glass rv">
+      <p>I’m a technology professional with a background in computer applications and practical exposure to cybersecurity, networking and software development.</p><br>
+      <p>I hold CompTIA Security+ and OCSP certifications, and I have hands-on project experience designing and developing Flutter application interfaces, booking workflows and application features.</p><br>
+      <p style="color:var(--mut)">Recognised for academic performance; participated in technical workshops and seminars.</p>
     </div>
-    <p class="lead" style="margin-top:30px">Recognised for academic performance; participated in technical workshops and seminars.</p>
+    <div class="glass facts rv">
+      <div><b>CompTIA Security+</b><span>Certified</span></div>
+      <div><b>OCSP</b><span>Offenso Certified Security Professional</span></div>
+      <div><b>BCA, 2022 to 2025</b><span>Bengaluru North University</span></div>
+      <div><b>Languages</b><span>Malayalam, English, Hindi</span></div>
+    </div>
   </div>
 </section>
 
+<div class="tick" aria-hidden="true"><div id="tk"></div></div>
+
 <section id="skills">
-  <div class="wrap">
-    <h2>Technical skills</h2>
-    <div class="skills">
-      <div class="skill"><h3>Programming</h3>
-        <ul class="tags"><li>Python</li><li>Java</li><li>Dart</li><li>C</li></ul></div>
-      <div class="skill"><h3>Mobile development</h3>
-        <ul class="tags"><li>Flutter</li><li>Dart</li></ul></div>
-      <div class="skill"><h3>Cybersecurity tools</h3>
-        <ul class="tags"><li>Nmap</li><li>Burp Suite</li><li>Metasploit</li><li>Nessus</li><li>Gobuster</li><li>WPScan</li><li>John the Ripper</li><li>Frida</li><li>JADX</li><li>Splunk</li></ul></div>
-      <div class="skill"><h3>Networking</h3>
-        <ul class="tags"><li>TCP/IP</li><li>DNS</li><li>DHCP</li><li>IP addressing</li><li>Subnetting</li><li>Routing and switching</li><li>Network security</li><li>FortiGate configuration</li></ul></div>
-      <div class="skill"><h3>Other</h3>
-        <ul class="tags"><li>Linux</li><li>Windows</li><li>Troubleshooting</li></ul></div>
-    </div>
+  <h2 class="t h rv">Tech <span>stack.</span></h2>
+  <div class="grid">
+    <div class="glass rv"><h3>Programming</h3><div class="chips"><i>Python</i><i>Java</i><i>Dart</i><i>C</i></div></div>
+    <div class="glass rv"><h3>Mobile</h3><div class="chips"><i>Flutter</i><i>Dart</i></div></div>
+    <div class="glass rv"><h3>Cybersecurity</h3><div class="chips"><i>Nmap</i><i>Burp Suite</i><i>Metasploit</i><i>Nessus</i><i>Gobuster</i><i>WPScan</i><i>John the Ripper</i><i>Frida</i><i>JADX</i><i>Splunk</i></div></div>
+    <div class="glass rv"><h3>Networking</h3><div class="chips"><i>TCP/IP</i><i>DNS</i><i>DHCP</i><i>IP addressing</i><i>Subnetting</i><i>Routing &amp; switching</i><i>Network security</i><i>FortiGate configuration</i></div></div>
+    <div class="glass rv"><h3>Other</h3><div class="chips"><i>Linux</i><i>Windows</i><i>Troubleshooting</i></div></div>
   </div>
 </section>
 
 <section id="projects">
-  <div class="wrap">
-    <h2>Projects</h2>
-    <div class="projects">
-
-      <article class="card">
-        <h3>Aqua Service: Water Service Booking App</h3>
-        <p class="stack">Flutter | Firebase (integration in progress)</p>
-        <ul class="pts">
-          <li>Designed and developed a customer-facing booking flow for home and water-related services, including car wash, water-tank cleaning, pressure washing, interlock cleaning, and house/roof cleaning.</li>
-          <li>Built the home interface with service cards and search, service-detail views, estimated pricing, date/time selection, address entry, and optional booking notes.</li>
-          <li>Implemented a booking confirmation flow and app navigation across Home, Bookings, and Profile sections; created an in-app booking-history interface.</li>
-          <li>Configured the Firebase project and Firestore-related dependencies for persistent booking storage; end-to-end Firebase integration and production booking management remain in progress.</li>
-        </ul>
-      </article>
-
-      <article class="card">
-        <h3>ThenguMate: Coconut &amp; Areca-Nut Climbing Booking App</h3>
-        <p class="stack">Flutter | Android</p>
-        <ul class="pts">
-          <li>Designed a Kerala-focused booking application for customers to request coconut-tree and areca-nut climbing services, with a simple green-themed interface and Malayalam/English direction.</li>
-          <li>Built the initial app flow with splash, phone-number entry and OTP-format validation screens, followed by a home screen with service selection and a quantity control for the number of trees.</li>
-          <li>Developed the booking form to capture the selected service, tree count, job location/address, preferred date and time, and optional instructions; included basic input validation and date selection.</li>
-          <li>Added the Home, Recent and Profile navigation structure. Phone OTP authentication, database-backed booking submission, booking-history persistence and worker notifications are planned backend features, not yet completed.</li>
-        </ul>
-      </article>
-
-      <article class="card">
-        <h3>Medicine Selling Application</h3>
-        <p class="stack">Flutter</p>
-        <ul class="pts">
-          <li>Developed Flutter UI components for a medicine-selling application, focusing on the customer-facing interface and screen structure.</li>
-          <li>Worked on application navigation and profile-related screens, including a visually structured profile layout inspired by modern media-app profile interfaces.</li>
-          <li>Focused on reusable interface elements, screen layout and user navigation. This project covers UI development rather than a completed payment, inventory or backend system.</li>
-        </ul>
-      </article>
-
-      <article class="card">
-        <h3>Vehicle Info Notifier</h3>
-        <p class="stack">Flutter | Android</p>
-        <span class="status">In development</span>
-        <ul class="pts">
-          <li>Planned an Android application for businesses managing vehicle fleets, with the initial use case covering a fleet of more than 30 vehicles.</li>
-          <li>Defined vehicle-document tracking requirements for insurance, Pollution Under Control (PUC), permit and road-tax renewal dates, along with additional vehicle maintenance/inspection date tracking.</li>
-          <li>Defined reminder notifications for upcoming and overdue renewal dates, with support for multiple users and a centralized view of vehicle records.</li>
-          <li>Currently in the architecture and implementation-planning stage; the feature scope is defined, but completed reminder delivery and production data storage are not yet built.</li>
-        </ul>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<section id="experience">
-  <div class="wrap">
-    <h2>Professional experience</h2>
-    <article class="entry">
-      <h3>Cybersecurity Intern</h3>
-      <p class="meta">Atmic Systemics, through Koshys Institute of Management Studies | 2023</p>
-      <ul class="pts">
-        <li>Conducted vulnerability scans and analysed results to identify potential security risks.</li>
-        <li>Supported simulated incident-response exercises and learned secure system and network practices.</li>
-        <li>Documented cybersecurity awareness activities and recommended basic risk-mitigation measures.</li>
+  <h2 class="t h rv">Built<span>.</span></h2>
+  <div class="grid">
+    <article class="glass card rv">
+      <span class="tag">Flutter</span><span class="tag">Firebase</span>
+      <h3>Aqua Service</h3><p style="color:var(--mut);font-size:14px">Water service booking app</p>
+      <ul>
+        <li>Customer booking flow for car wash, water-tank cleaning, pressure washing, interlock and roof cleaning.</li>
+        <li>Home with service cards and search, detail views, estimated pricing, date/time, address and notes.</li>
+        <li>Booking confirmation, Home / Bookings / Profile navigation and in-app history.</li>
+        <li>Firebase and Firestore configured; end-to-end integration in progress.</li>
+      </ul>
+    </article>
+    <article class="glass card rv">
+      <span class="tag">Flutter</span><span class="tag">Android</span>
+      <h3>ThenguMate</h3><p style="color:var(--mut);font-size:14px">Coconut &amp; areca-nut climbing booking</p>
+      <ul>
+        <li>Kerala-focused app with a green interface and Malayalam / English direction.</li>
+        <li>Splash, phone entry and OTP-format validation, then service selection with tree-count control.</li>
+        <li>Booking form: location, date, time and instructions with basic validation.</li>
+        <li>OTP auth, database bookings and worker notifications are planned backend features.</li>
+      </ul>
+    </article>
+    <article class="glass card rv">
+      <span class="tag">Flutter</span>
+      <h3>Medicine Selling App</h3><p style="color:var(--mut);font-size:14px">Customer-facing UI</p>
+      <ul>
+        <li>Flutter UI components and screen structure for the customer experience.</li>
+        <li>Navigation and a structured profile layout inspired by modern media apps.</li>
+        <li>Reusable interface elements. UI work only; no payment, inventory or backend.</li>
+      </ul>
+    </article>
+    <article class="glass card rv">
+      <span class="tag">Flutter</span><span class="tag">Android</span><span class="tag live">In development</span>
+      <h3>Vehicle Info Notifier</h3><p style="color:var(--mut);font-size:14px">Fleet document tracking</p>
+      <ul>
+        <li>Planned for businesses managing fleets of 30+ vehicles.</li>
+        <li>Tracks insurance, PUC, permit and road-tax renewals plus maintenance dates.</li>
+        <li>Reminders for upcoming and overdue dates, multi-user access, central view.</li>
+        <li>In architecture and planning stage; reminders and storage not yet built.</li>
       </ul>
     </article>
   </div>
+
+  <h2 class="t h rv" style="margin-top:90px">My <span>internship.</span></h2>
+  <article class="glass card rv">
+    <span class="tag">2023</span>
+    <h3>Cybersecurity Intern</h3><p style="color:var(--mut);font-size:14px">Atmic Systemics, through Koshys Institute of Management Studies</p>
+    <ul>
+      <li>Conducted vulnerability scans and analysed results to identify potential security risks.</li>
+      <li>Supported simulated incident-response exercises and learned secure system and network practices.</li>
+      <li>Documented cybersecurity awareness activities and recommended basic risk-mitigation measures.</li>
+    </ul>
+  </article>
 </section>
 
-<section id="education">
-  <div class="wrap">
-    <h2>Certifications &amp; education</h2>
-    <div class="two">
-      <article class="entry">
-        <h3>Certifications</h3>
-        <ul class="pts" style="margin-top:12px">
-          <li>CompTIA Security+</li>
-          <li>Offenso Certified Security Professional (OCSP), Offenso Hackers Academy</li>
-        </ul>
-      </article>
-      <article class="entry">
-        <h3>Education</h3>
-        <p class="meta">2022 to 2025</p>
-        <p>Bachelor of Computer Applications (BCA)<br>Bengaluru North University, Koshys Institute of Management Studies</p>
-      </article>
+<section id="journey">
+  <h2 class="t h rv">My <span>journey.</span></h2>
+  <div class="glass jr rv">
+    <svg viewBox="0 0 900 260" role="img" aria-label="Timeline from 2022 to 2026">
+      <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7a0a18"/><stop offset="1" stop-color="#ff1f3d"/></linearGradient></defs>
+      <path class="line" d="M60 200 C150 200 150 150 230 150 S350 120 420 110 S560 120 640 80 S790 50 850 40" fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round"/>
+      <g fill="#ff1f3d" stroke="#070405" stroke-width="3">
+        <circle cx="60" cy="200" r="9"/><circle cx="230" cy="150" r="9"/><circle cx="420" cy="110" r="9"/><circle cx="640" cy="80" r="9"/><circle cx="850" cy="40" r="9"/>
+      </g>
+      <g text-anchor="middle">
+        <text class="y" x="60" y="236">2022</text><text x="60" y="256">BCA begins</text>
+        <text class="y" x="230" y="186">2023</text><text x="230" y="206">Cybersecurity internship</text>
+        <text class="y" x="420" y="146">2025</text><text x="420" y="166">BCA graduate</text>
+        <text class="y" x="640" y="116">CERTIFIED</text><text x="640" y="136">Security+ and OCSP</text>
+        <text class="y" x="800" y="26">FORTIGATE</text><text x="780" y="74" text-anchor="end">Network security config</text>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="t h rv">Let’s <span>talk.</span></h2>
+  <div class="cg">
+    <form class="glass rv" id="f">
+      <input id="n" placeholder="Your name" required>
+      <input id="e" type="email" placeholder="Your email" required>
+      <textarea id="m" placeholder="Tell me about the opportunity" required></textarea>
+      <button class="btn pri" type="submit">Send message</button>
+    </form>
+    <div class="glass links rv">
+      <a href="mailto:vyshnavindira@gmail.com">Email <span>vyshnavindira@gmail.com</span></a>
+      <a href="tel:+918590169089">Phone <span>+91 8590169089</span></a>
+      <a href="https://linkedin.com/in/vyshnav-pp-938a102a5" target="_blank" rel="noopener">LinkedIn <span>vyshnav-pp-938a102a5</span></a>
+      <a href="Vyshnav_P_P_CV.pdf">Curriculum vitae <span>Download PDF</span></a>
+      <a href="#about">Location <span>India</span></a>
     </div>
   </div>
+  <div class="sig h">Vyshnav P P</div>
 </section>
+<footer>© 2026 Vyshnav P P</footer>
 
-<section id="contact" class="contact">
-  <div class="wrap">
-    <h2>Contact</h2>
-    <a class="row" href="mailto:vyshnavindira@gmail.com">Email <span>vyshnavindira@gmail.com</span></a>
-    <a class="row" href="tel:+918590169089">Phone <span>+91 8590169089</span></a>
-    <a class="row" href="https://linkedin.com/in/vyshnav-pp-938a102a5" target="_blank" rel="noopener">LinkedIn <span>linkedin.com/in/vyshnav-pp-938a102a5</span></a>
-    <a class="row" href="Vyshnav_P_P_CV.pdf" download="Vyshnav_P_P_CV.pdf">Curriculum vitae <span>Download PDF</span></a>
-    <a class="row" href="#about" style="border:0">Location <span>India</span></a>
-  </div>
-</section>
-
-<footer>&copy; 2026 Vyshnav P P</footer>
+<script>
+// scroll reveal
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+// skills ticker
+var w=['Cybersecurity','Networking','Flutter','Python','Burp Suite','Nmap','Metasploit','FortiGate','Splunk','Linux'];
+var h=w.map(function(s,i){return i%2?'<b>'+s+'</b>':'<span>'+s+'</span>'}).join('');
+document.getElementById('tk').innerHTML=h+h;
+// nav highlight
+var links=document.querySelectorAll('nav a'),secs=[].map.call(links,function(a){return document.querySelector(a.getAttribute('href'))});
+addEventListener('scroll',function(){var y=scrollY+200,c=0;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)c=i});links.forEach(function(a,i){a.classList.toggle('on',i===c)})},{passive:true});
+// contact form opens the visitor's mail app
+document.getElementById('f').addEventListener('submit',function(ev){ev.preventDefault();
+ var n=document.getElementById('n').value,e=document.getElementById('e').value,m=document.getElementById('m').value;
+ location.href='mailto:vyshnavindira@gmail.com?subject='+encodeURIComponent('Portfolio message from '+n)+'&body='+encodeURIComponent(m+'\n\n'+n+' ('+e+')');});
+</script>
 </body>
 </html>
